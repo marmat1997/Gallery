@@ -174,6 +174,9 @@
     <string name="autoplay_videos">Play videos automatically</string>
     <string name="remember_last_video_position">Remember last video playback position</string>
     <string name="loop_videos">Loop videos</string>
+    <string name="motion_photos">Motion Photos</string>
+    <string name="autoplay_motion_photos">Play motion photos automatically</string>
+    <string name="loop_motion_photos">Loop motion photo videos</string>
     <string name="animate_gifs">Animate GIFs at thumbnails</string>
     <string name="max_brightness">Max brightness when viewing fullscreen media</string>
     <string name="render_ultra_hdr_photos">Show Ultra HDR photos in HDR</string>
@@ -303,4 +306,6 @@
         Haven't found some strings? There's more at
         https://github.com/FossifyOrg/Commons/tree/master/commons/src/main/res
     -->
+    <string name="export_motion_video">Export video</string>
+    <string name="motion_video_saved">Video saved</string>
 </resources>

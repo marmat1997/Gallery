@@ -271,4 +271,6 @@
     <string name="on_video_tap">Al tocar el video</string>
     <string name="open_in_app_player">Abrir el reproductor de la aplicación</string>
     <string name="open_system_default_player">Abrir la aplicación de reproducción predeterminada</string>
+    <string name="export_motion_video">Exportar video</string>
+    <string name="motion_video_saved">Video guardado</string>
 </resources>
