@@ -308,4 +308,10 @@
     -->
     <string name="export_motion_video">Export video</string>
     <string name="motion_video_saved">Video saved</string>
+    <string name="capture_frame">Capture frame</string>
+    <string name="save_frame">Save</string>
+    <string name="previous_frame">◀ Frame</string>
+    <string name="next_frame">Frame ▶</string>
+    <string name="frame_saved">Frame saved</string>
+    <string name="frame_not_saved">Could not save the frame</string>
 </resources>

@@ -306,6 +306,8 @@ class ViewPagerActivity : BaseViewerActivity(), ViewPager.OnPageChangeListener, 
                 findItem(R.id.menu_print).isVisible = currentMedium.isImage() || currentMedium.isRaw()
                 findItem(R.id.menu_export_motion_video).isVisible =
                     getCurrentPhotoFragment()?.motionPhotoInfo != null && !currentMedium.path.startsWith("content:/")
+                findItem(R.id.menu_capture_frame).isVisible = !currentMedium.path.startsWith("content:/") &&
+                    (currentMedium.isVideo() || getCurrentPhotoFragment()?.motionPhotoInfo != null)
                 findItem(R.id.menu_resize).isVisible = visibleBottomActions and BOTTOM_ACTION_RESIZE == 0 && currentMedium.isImage()
                 findItem(R.id.menu_hide).isVisible =
                     (!isRPlus() || isExternalStorageManager()) && !currentMedium.isHidden() && visibleBottomActions and BOTTOM_ACTION_TOGGLE_VISIBILITY == 0 && !currentMedium.getIsInRecycleBin()
@@ -379,6 +381,7 @@ class ViewPagerActivity : BaseViewerActivity(), ViewPager.OnPageChangeListener, 
                 R.id.menu_create_shortcut -> createShortcut()
                 R.id.menu_resize -> resizeImage()
                 R.id.menu_export_motion_video -> exportMotionVideo()
+                R.id.menu_capture_frame -> captureFrame()
                 R.id.menu_settings -> launchSettings()
                 R.id.menu_copy_to_clipboard -> copyImageToClipboard()
                 else -> return@setOnMenuItemClickListener false
@@ -1155,6 +1158,20 @@ class ViewPagerActivity : BaseViewerActivity(), ViewPager.OnPageChangeListener, 
     private fun resizeImage() {
         val oldPath = getCurrentPath()
         launchResizeImageDialog(oldPath)
+    }
+
+    private fun captureFrame() {
+        val intent = Intent(this, FrameCaptureActivity::class.java)
+        intent.putExtra(FrameCaptureActivity.EXTRA_PATH, getCurrentPath())
+        val motionPhoto = getCurrentPhotoFragment()?.motionPhotoInfo
+        if (motionPhoto != null) {
+            intent.putExtra(FrameCaptureActivity.EXTRA_OFFSET, motionPhoto.videoOffsetFromStart)
+            intent.putExtra(FrameCaptureActivity.EXTRA_LENGTH, motionPhoto.videoLength)
+        } else {
+            val position = (getCurrentFragment() as? VideoFragment)?.currentPositionMs ?: 0L
+            intent.putExtra(FrameCaptureActivity.EXTRA_POSITION_MS, position)
+        }
+        startActivity(intent)
     }
 
     private fun exportMotionVideo() {

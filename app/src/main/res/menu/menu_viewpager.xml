@@ -135,6 +135,11 @@
         android:title="@string/export_motion_video"
         app:showAsAction="never" />
     <item
+        android:id="@+id/menu_capture_frame"
+        android:showAsAction="never"
+        android:title="@string/capture_frame"
+        app:showAsAction="never" />
+    <item
         android:id="@+id/menu_resize"
         android:showAsAction="never"
         android:title="@string/resize"

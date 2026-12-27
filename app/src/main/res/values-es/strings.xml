@@ -273,4 +273,10 @@
     <string name="open_system_default_player">Abrir la aplicación de reproducción predeterminada</string>
     <string name="export_motion_video">Exportar video</string>
     <string name="motion_video_saved">Video guardado</string>
+    <string name="capture_frame">Capturar cuadro</string>
+    <string name="save_frame">Guardar</string>
+    <string name="previous_frame">◀ Cuadro</string>
+    <string name="next_frame">Cuadro ▶</string>
+    <string name="frame_saved">Captura guardada</string>
+    <string name="frame_not_saved">No se pudo guardar la captura</string>
 </resources>

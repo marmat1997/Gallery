@@ -102,6 +102,10 @@
             android:resizeableActivity="true" />
 
         <activity
+            android:name=".activities.FrameCaptureActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".activities.ViewPagerActivity"
             android:configChanges="orientation|keyboardHidden|screenSize"
             android:exported="true"
