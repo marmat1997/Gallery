@@ -2,7 +2,7 @@
 
 Última actualización: 27 de diciembre de 2026
 
-**Another Gallery no recopila, no almacena en servidores ni comparte tus datos personales.** No tiene cuentas, publicidad ni herramientas de analítica.
+**Another Gallery no recopila, no almacena en servidores ni comparte tus datos personales.** No tiene permiso de acceso a Internet, cuentas, publicidad ni herramientas de analítica.
 
 ## Qué datos usa la aplicación
 
@@ -32,7 +32,7 @@ Puedes escribir en https://github.com/marmat1997/Gallery/issues o al correo de c
 
 Last updated: December 27, 2026
 
-**Another Gallery does not collect, upload or share your personal data.** It has no accounts, ads or analytics.
+**Another Gallery does not collect, upload or share your personal data.** It has no internet permission, accounts, ads or analytics.
 
 The app reads the photos and videos on your device, including the metadata stored in them (date, camera, location), to display, organize and edit them. All processing happens on your device. Exported videos and captured frames are saved on your device.
 
