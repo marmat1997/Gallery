@@ -40,6 +40,8 @@ android {
         targetSdk = project.libs.versions.app.build.targetSDK.get().toInt()
         versionName = project.property("VERSION_NAME").toString()
         versionCode = baseVersionCode
+        // the shared library builds the launcher icon component names from the application ID
+        manifestPlaceholders["baseAppId"] = project.property("APP_ID").toString()
     }
 
     signingConfigs {
@@ -125,7 +127,8 @@ android {
         )
     }
 
-    namespace = project.property("APP_ID").toString()
+    // the source packages keep their original names
+    namespace = "org.fossify.gallery"
 
     lint {
         checkReleaseBuilds = false
